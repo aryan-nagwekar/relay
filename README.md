@@ -1,5 +1,7 @@
 # Relay · zero-downtime secret rotation
 
+**25-second walkthrough:** https://youtu.be/qbNovhEs_QQ
+
 ## What the posting asks for
 
 The IAM Software Engineer I role describes building services that store credentials, rotate them and control application access. It also calls for REST APIs, automated unit and integration tests, CI/CD familiarity and production support with logs, metrics and alerts. Relay is an independent prototype built with synthetic services and credentials. [Employer posting](https://careers.nike.com/software-engineer-i/job/R-99041)
