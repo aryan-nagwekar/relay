@@ -1,0 +1,10 @@
+.........                                                                [100%]
+9 passed in 1.53s
+requests: 200, auth failures: 0
+requests during overlap: 100 (50 on v1, 50 on v2)
+denied access: HTTP 403
+ALERT: revoked version used (v1, HTTP 401)
+rotations: 1
+failed_accesses: 2
+overlap_duration_ms_total: 486
+revoked_version_alerts: 1
